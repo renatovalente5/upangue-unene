@@ -9,7 +9,7 @@ function propostas(caminho) {
     const atual = v === CFG.variante;
     return `<a href="${base}${caminho}"${atual ? ' aria-current="true"' : ''}><strong>${v.toUpperCase()}</strong> ${esc(PROPOSTAS[v])}</a>`;
   }).join('');
-  return `<aside class="propostas" data-fixo aria-label="As três propostas do site"><span>Site</span>${links}</aside>`;
+  return `<aside class="propostas" data-fixo aria-label="As propostas do site"><span>Site</span>${links}</aside>`;
 }
 
 export function documento(v, pg) {

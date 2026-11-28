@@ -10,9 +10,11 @@ Portugal e em Angola. Os orçamentos pedem-se pelo WhatsApp: o formulário escre
   - A «Prumo» na raiz — clara e calma, Familjen Grotesk, cartões brancos de cantos generosos;
   - B «Betão» em `/propostas/b/` — escura e forte como as capas deles, Anek Latin estreita, três vídeos na capa;
   - C «Planta» em `/propostas/c/` — técnica, papel com quadrícula, IBM Plex, cotas laranja e o registo das obras.
+    A 28 nov 2026 só a A e a B foram à marca: a C continua construída, mas saiu da barrinha das propostas
+    (`scripts/construir.sh`, a variável P).
 - Conteúdo: `content/marca.json` (textos, contactos e a firma, com as fontes), `content/servicos.json` e
   `content/obras.json` (as obras do Instagram, com a publicação de onde vêm). O que a marca ainda não disse aparece
-  «[por confirmar: …]» (o email, a validade do orçamento e quando se paga o resto).
+  «[por confirmar]» (só o email).
 - Imagens: `media/` (recortes das publicações e dos destaques, sem os textos por cima) → `scripts/imagens.py` →
   `assets/img/`; os vídeos curtos em `assets/video/`.
 - Marca: `assets/marca/` — o logótipo deles (o último fotograma do reel dos telhados, onde aparece inteiro), com o
