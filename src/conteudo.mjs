@@ -126,9 +126,9 @@ export const TERMOS = {
 <h2>1. Quem somos</h2>
 ${identificacao()}
 <h2>2. Orçamentos</h2>
-<p>Os orçamentos são gratuitos e sem compromisso. Fazemo-los por mensagem, a partir das fotografias e das medidas que nos envia, ou depois de vermos o espaço. Cada orçamento descreve os trabalhos, os materiais, o prazo e o preço com IVA, e é válido ${porConfirmar('validade do orçamento (dias)')}.</p>
+<p>Os orçamentos são gratuitos e sem compromisso. Fazemo-los por mensagem, a partir das fotografias e das medidas que nos envia, ou depois de vermos o espaço. Cada orçamento descreve os trabalhos, os materiais, o prazo e o preço com IVA, e diz até quando é válido.</p>
 <h2>3. Adjudicação e pagamento</h2>
-<p>Na adjudicação paga 50 % do valor do orçamento; o restante paga-se ${porConfirmar('quando: no fim da obra ou por fases')}. Aceitamos dinheiro, Multibanco e MB WAY. Passamos fatura de todos os pagamentos.</p>
+<p>Na adjudicação paga 50 % do valor do orçamento; o restante paga-se como ficar combinado no orçamento. Aceitamos dinheiro, Multibanco e MB WAY. Passamos fatura de todos os pagamentos.</p>
 <h2>4. Alterações à obra</h2>
 <p>O que mudar durante a obra (trabalhos a mais ou a menos) fica combinado por escrito, com o preço, antes de ser feito.</p>
 <h2>5. Litígios e reclamações</h2>
