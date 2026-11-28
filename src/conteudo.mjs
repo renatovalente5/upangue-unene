@@ -152,7 +152,7 @@ ${identificacao()}
 ${destinatariosHtml({ alojamento: 'github-pages', whatsapp: true, instagram: true, facebookPage: true }, { formato: 'lista' })}
 <h2>Os seus direitos</h2>
 <div class="direitos">
-<p>Pode exercer os seus direitos pelo WhatsApp, pelo telefone ${esc(MARCA.telefone)} ${NOTA_CHAMADA} ou por email (${MARCA.email ? esc(MARCA.email) : porConfirmar('email')}). Respondemos no prazo de um mês (RGPD, art. 12.º, n.º 3).</p>
+<p>Pode exercer os seus direitos pelo WhatsApp, pelo telefone ${esc(MARCA.telefone)} ${NOTA_CHAMADA} ou por email (${MARCA.email ? `<a href="mailto:${esc(MARCA.email)}">${esc(MARCA.email)}</a>` : porConfirmar('email')}). Respondemos no prazo de um mês (RGPD, art. 12.º, n.º 3).</p>
 <ul>${DIREITOS.map((d) => `<li><strong>${esc(d.nome)}</strong>: ${esc(d.descricao)}</li>`).join('')}</ul>
 <p>Se achar que o tratamento não cumpre a lei, pode reclamar à Comissão Nacional de Proteção de Dados: <a href="${CNPD_URL}" target="_blank" rel="noopener">cnpd.pt</a>.</p>
 </div>`,
