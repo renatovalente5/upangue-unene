@@ -1,0 +1,243 @@
+[
+  {
+    "id": "casa-recuperada",
+    "titulo": "Casa abandonada, recuperada",
+    "local": "",
+    "data": "2026-11",
+    "servicos": [
+      "remodelacoes",
+      "barramento-e-pintura",
+      "pavimentos"
+    ],
+    "fotos": [
+      "casa-depois",
+      "casa-antes",
+      "casa-interior"
+    ],
+    "antes": "casa-antes",
+    "texto": "Onde muitos viam uma casa abandonada, vimos uma oportunidade: fachada pintada, interiores refeitos e piso novo.",
+    "fonte": "DgITB1KtSTq, 24 nov 2026"
+  },
+  {
+    "id": "sala-corroios",
+    "titulo": "Sala com perfis de luz",
+    "local": "Corroios",
+    "data": "2026-11",
+    "servicos": [
+      "tetos-com-luz",
+      "molduras-e-revestimentos",
+      "pavimentos"
+    ],
+    "fotos": [
+      "sala-corroios",
+      "sala-corroios-teto"
+    ],
+    "video": "sala-corroios",
+    "texto": "Perfis de LED embutidos no teto, painel de efeito mármore para a televisão, ripado e piso flutuante.",
+    "fonte": "Df4ihEhtQmi, 18 nov 2026 (Corroios)"
+  },
+  {
+    "id": "humidade-e-pladur",
+    "titulo": "Humidade tratada, teto novo",
+    "local": "",
+    "data": "2026-10",
+    "servicos": [
+      "humidade",
+      "pladur",
+      "tetos-com-luz"
+    ],
+    "fotos": [
+      "teto-candeeiro"
+    ],
+    "texto": "Tratámos a humidade e fizemos os acabamentos em pladur, com uma sanca aberta e luz à volta do teto.",
+    "fonte": "DemTJPuNy9l, 17 out 2026"
+  },
+  {
+    "id": "telhado-baixa-da-banheira",
+    "titulo": "Limpeza de telhado",
+    "local": "Baixa da Banheira",
+    "data": "2026-10",
+    "servicos": [
+      "telhados"
+    ],
+    "fotos": [
+      "telhado"
+    ],
+    "video": "telhado",
+    "texto": "Musgo e sujidade fora, telhas e claraboias revistas antes das chuvas.",
+    "fonte": "Dd9CSFMtERK, 1 out 2026 (Baixa da Banheira)"
+  },
+  {
+    "id": "obra-107",
+    "titulo": "Remodelação geral",
+    "numero": "107",
+    "local": "Odivelas",
+    "data": "2026-05",
+    "servicos": [
+      "remodelacoes",
+      "pladur",
+      "tetos-com-luz"
+    ],
+    "fotos": [
+      "quarto-sanca"
+    ],
+    "texto": "Do antigo ao moderno em poucos dias: teto novo, sanca com luz e pintura.",
+    "fonte": "DY2b9AutnWc, 27 mai 2026 (Odivelas)"
+  },
+  {
+    "id": "molduras-lisboa",
+    "titulo": "Molduras na sala",
+    "local": "Lisboa",
+    "data": "2026-05",
+    "servicos": [
+      "molduras-e-revestimentos"
+    ],
+    "fotos": [
+      "molduras"
+    ],
+    "texto": "Molduras aplicadas na parede da sala e pintadas de branco.",
+    "fonte": "destaque «aplicação de mol», 9 mai 2026; DaXlsT_twq_, 4 jul 2026 (Lisboa)"
+  },
+  {
+    "id": "hall-lisboa",
+    "titulo": "Hall pintado de cinzento",
+    "local": "Lisboa",
+    "data": "2026-04",
+    "servicos": [
+      "barramento-e-pintura"
+    ],
+    "fotos": [
+      "hall-cinzento"
+    ],
+    "texto": "Paredes barradas e pintadas à máquina, com os nichos a condizer.",
+    "fonte": "DXFBcKxjWgl, 13 abr 2026 (Lisboa)"
+  },
+  {
+    "id": "painel-tv-lisboa",
+    "titulo": "Painel de TV com luz",
+    "local": "Lisboa",
+    "data": "2026-04",
+    "servicos": [
+      "pladur",
+      "tetos-com-luz"
+    ],
+    "fotos": [
+      "painel-tv",
+      "painel-tv-placas",
+      "painel-tv-luz"
+    ],
+    "texto": "Estrutura, placas, barramento e luz por trás: um painel luminoso feito em pladur.",
+    "fonte": "DWyeH5ZDVmN, 6 abr 2026 (Lisboa)"
+  },
+  {
+    "id": "casa-de-banho-corroios",
+    "titulo": "Casa de banho",
+    "local": "Corroios",
+    "data": "2026-04",
+    "servicos": [
+      "casas-de-banho"
+    ],
+    "fotos": [
+      "casa-banho",
+      "casa-banho-duche",
+      "casa-banho-antes"
+    ],
+    "antes": "casa-banho-antes",
+    "texto": "Revestimentos novos, base de duche com resguardo, móvel e espelho com luz.",
+    "fonte": "DWrPyuUDRQc, 3 abr 2026 (Corroios)"
+  },
+  {
+    "id": "teto-perfis",
+    "titulo": "Teto com perfis de luz",
+    "local": "",
+    "data": "2026-04",
+    "servicos": [
+      "tetos-com-luz",
+      "pladur"
+    ],
+    "fotos": [
+      "teto-perfis"
+    ],
+    "video": "teto-perfis",
+    "texto": "Pé-direito duplo com perfis pretos de luz e focos embutidos no pladur.",
+    "fonte": "DWl5THZDTMG, 1 abr 2026"
+  },
+  {
+    "id": "igreja-adp",
+    "titulo": "Igreja ADP",
+    "local": "Angola",
+    "data": "2026-03",
+    "servicos": [
+      "pladur",
+      "tetos-com-luz"
+    ],
+    "fotos": [
+      "igreja"
+    ],
+    "video": "igreja",
+    "texto": "Do desenho em 3D à obra: teto curvo com focos, luz embutida e o painel com a cruz.",
+    "fonte": "destaque «🇦🇴obr igreja ADP», 13 mar 2026"
+  },
+  {
+    "id": "divisoria-amora",
+    "titulo": "Divisória com nichos",
+    "local": "Amora",
+    "data": "2024-09",
+    "servicos": [
+      "pladur",
+      "tetos-com-luz"
+    ],
+    "fotos": [
+      "divisoria",
+      "divisoria-antes"
+    ],
+    "antes": "divisoria-antes",
+    "texto": "Uma divisória em pladur com nichos e luz, a separar a sala da entrada.",
+    "fonte": "C_kYTKbNSDo, 6 set 2024 (Amora, Seixal)"
+  },
+  {
+    "id": "teto-corroios",
+    "titulo": "Teto falso e lareira",
+    "local": "Corroios",
+    "data": "2024-09",
+    "servicos": [
+      "pladur"
+    ],
+    "fotos": [
+      "estrutura-teto"
+    ],
+    "texto": "A estrutura do teto falso e uma lareira de canto, em pladur.",
+    "fonte": "C_wAR65tyIn, 10 set 2024 (Corroios)"
+  },
+  {
+    "id": "parede-tv-amora",
+    "titulo": "Parede de TV com lareira",
+    "local": "Amora",
+    "data": "2024-08",
+    "servicos": [
+      "pladur",
+      "humidade",
+      "tetos-com-luz"
+    ],
+    "fotos": [
+      "tv-lareira",
+      "placas-hidrofugas"
+    ],
+    "texto": "Placas hidrófugas, nichos com luz e uma lareira embutida na parede da televisão.",
+    "fonte": "C-71TmDNUhQ, 21 ago 2024 (Amora)"
+  },
+  {
+    "id": "escritorios-lisboa",
+    "titulo": "Divisórias num escritório",
+    "local": "Lisboa",
+    "data": "2024-08",
+    "servicos": [
+      "pladur"
+    ],
+    "fotos": [
+      "estrutura"
+    ],
+    "texto": "Estrutura e placagem das divisórias de um piso de escritórios.",
+    "fonte": "C-ulpVBtD6o, 16 ago 2024 (Torres de Lisboa); destaques «Works» e «Divisórias» (13 ago 2024)"
+  }
+]

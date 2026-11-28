@@ -1,0 +1,128 @@
+[
+  {
+    "id": "remodelacoes",
+    "nome": "Remodelações completas",
+    "curto": "Remodelações",
+    "frase": "Casas, escritórios e lojas, do início ao último acabamento.",
+    "itens": [
+      "Casas e apartamentos",
+      "Escritórios e espaços comerciais",
+      "Tomadas, candeeiros e espelhos",
+      "Mudança e arrumação da mobília"
+    ],
+    "foto": "casa-depois",
+    "alt": "Fachada de uma casa recuperada, pintada de branco, com uma palmeira à porta"
+  },
+  {
+    "id": "pladur",
+    "nome": "Pladur",
+    "curto": "Pladur",
+    "frase": "Tetos falsos, paredes e divisórias, com isolamento térmico e acústico.",
+    "itens": [
+      "Tetos falsos e tetos flutuantes",
+      "Paredes e divisórias",
+      "Placas hidrófugas para zonas húmidas",
+      "Nichos, painéis de TV e lareiras"
+    ],
+    "foto": "divisoria",
+    "alt": "Divisória em pladur com nichos, a separar a sala da entrada"
+  },
+  {
+    "id": "tetos-com-luz",
+    "nome": "Tetos com luz",
+    "curto": "Tetos com luz",
+    "frase": "Sancas abertas, perfis de LED e focos, pensados com o teto.",
+    "itens": [
+      "Sancas abertas com fita LED",
+      "Perfis de luz embutidos",
+      "Focos e candeeiros",
+      "Painéis luminosos em pladur"
+    ],
+    "foto": "teto-perfis",
+    "alt": "Teto de pé-direito duplo com perfis pretos de luz e focos embutidos"
+  },
+  {
+    "id": "barramento-e-pintura",
+    "nome": "Barramento e pintura",
+    "curto": "Barramento e pintura",
+    "frase": "Paredes e tetos lisos, barrados em três demãos e pintados à máquina ou à trincha.",
+    "itens": [
+      "Barramento e lixamento",
+      "Primário e pintura interior",
+      "Pintura exterior",
+      "Reparação de fissuras e juntas"
+    ],
+    "foto": "hall-cinzento",
+    "alt": "Hall pintado de cinzento, com nichos e piso de madeira"
+  },
+  {
+    "id": "humidade",
+    "nome": "Humidade e infiltrações",
+    "curto": "Humidade",
+    "frase": "Primeiro resolvemos a causa, depois fazemos o acabamento.",
+    "itens": [
+      "Fungos e bolor",
+      "Impermeabilização",
+      "Tetos e paredes hidrófugos",
+      "Isolamento térmico"
+    ],
+    "foto": "placas-hidrofugas",
+    "alt": "Sala em obra com placas hidrófugas verdes nas paredes"
+  },
+  {
+    "id": "pavimentos",
+    "nome": "Piso flutuante",
+    "curto": "Piso flutuante",
+    "frase": "Piso flutuante e vinílico, assente sobre manta, com rodapés a condizer.",
+    "itens": [
+      "Piso flutuante",
+      "Piso vinílico",
+      "Rodapés",
+      "Manta de isolamento"
+    ],
+    "foto": "sala-corroios-teto",
+    "alt": "Sala com piso flutuante novo e perfis de luz no teto"
+  },
+  {
+    "id": "molduras-e-revestimentos",
+    "nome": "Molduras e revestimentos",
+    "curto": "Molduras e revestimentos",
+    "frase": "Molduras na parede, ripados, papel de parede e painéis de efeito mármore.",
+    "itens": [
+      "Molduras decorativas",
+      "Painéis ripados",
+      "Papel de parede",
+      "Painéis de efeito mármore"
+    ],
+    "foto": "molduras",
+    "alt": "Sala com molduras brancas na parede, um sofá e um candeeiro de cristal"
+  },
+  {
+    "id": "casas-de-banho",
+    "nome": "Casas de banho",
+    "curto": "Casas de banho",
+    "frase": "Remodelação completa: revestimentos, base de duche, móvel e espelho com luz.",
+    "itens": [
+      "Azulejo e revestimentos",
+      "Base de duche e resguardo",
+      "Móvel, lavatório e espelho com luz",
+      "Teto e iluminação"
+    ],
+    "foto": "casa-banho",
+    "alt": "Casa de banho renovada, com móvel branco, espelho com luz e azulejo cinzento"
+  },
+  {
+    "id": "telhados",
+    "nome": "Telhados",
+    "curto": "Telhados",
+    "frase": "Limpeza e manutenção do telhado, antes que a chuva mostre o problema.",
+    "itens": [
+      "Musgo e sujidade",
+      "Telhas partidas ou deslocadas",
+      "Caleiras e infiltrações",
+      "Claraboias"
+    ],
+    "foto": "telhado",
+    "alt": "Telhado de telha laranja com claraboias, visto de cima"
+  }
+]

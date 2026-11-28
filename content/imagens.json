@@ -1,0 +1,253 @@
+{
+ "casa-antes": {
+  "w": 720,
+  "h": 1280,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "casa-banho-antes": {
+  "w": 1080,
+  "h": 1166,
+  "larguras": [
+   400,
+   720,
+   1080
+  ]
+ },
+ "casa-banho-duche": {
+  "w": 1080,
+  "h": 1440,
+  "larguras": [
+   400,
+   720,
+   1080
+  ]
+ },
+ "casa-banho": {
+  "w": 1080,
+  "h": 1440,
+  "larguras": [
+   400,
+   720,
+   1080
+  ]
+ },
+ "casa-depois": {
+  "w": 720,
+  "h": 1280,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "casa-interior": {
+  "w": 720,
+  "h": 1280,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "divisoria-antes": {
+  "w": 1440,
+  "h": 1116,
+  "larguras": [
+   400,
+   720,
+   1080,
+   1440
+  ]
+ },
+ "divisoria": {
+  "w": 1440,
+  "h": 1800,
+  "larguras": [
+   400,
+   720,
+   1080,
+   1440
+  ]
+ },
+ "dono": {
+  "w": 720,
+  "h": 960,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "estrutura-teto": {
+  "w": 810,
+  "h": 1440,
+  "larguras": [
+   400,
+   720,
+   810
+  ]
+ },
+ "estrutura": {
+  "w": 1440,
+  "h": 1800,
+  "larguras": [
+   400,
+   720,
+   1080,
+   1440
+  ]
+ },
+ "hall-cinzento": {
+  "w": 720,
+  "h": 956,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "igreja": {
+  "w": 720,
+  "h": 1268,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "molduras": {
+  "w": 720,
+  "h": 844,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "painel-tv-luz": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   400,
+   720,
+   1080
+  ]
+ },
+ "painel-tv-placas": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   400,
+   720,
+   1080
+  ]
+ },
+ "painel-tv": {
+  "w": 800,
+  "h": 820,
+  "larguras": [
+   400,
+   720,
+   800
+  ]
+ },
+ "placas-hidrofugas": {
+  "w": 1440,
+  "h": 1085,
+  "larguras": [
+   400,
+   720,
+   1080,
+   1440
+  ]
+ },
+ "quarto-sanca": {
+  "w": 720,
+  "h": 956,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "sala-corroios-teto": {
+  "w": 1320,
+  "h": 2018,
+  "larguras": [
+   400,
+   720,
+   1080,
+   1320
+  ]
+ },
+ "sala-corroios": {
+  "w": 720,
+  "h": 1191,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "telhado": {
+  "w": 720,
+  "h": 1203,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "teto-candeeiro": {
+  "w": 720,
+  "h": 563,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "teto-perfis": {
+  "w": 720,
+  "h": 1280,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "tv-lareira": {
+  "w": 1440,
+  "h": 803,
+  "larguras": [
+   400,
+   720,
+   1080,
+   1440
+  ]
+ },
+ "video-igreja": {
+  "w": 720,
+  "h": 1280,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "video-sala-corroios": {
+  "w": 720,
+  "h": 1280,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "video-telhado": {
+  "w": 720,
+  "h": 1280,
+  "larguras": [
+   400,
+   720
+  ]
+ },
+ "video-teto-perfis": {
+  "w": 720,
+  "h": 1280,
+  "larguras": [
+   400,
+   720
+  ]
+ }
+}
